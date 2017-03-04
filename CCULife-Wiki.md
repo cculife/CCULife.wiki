@@ -1,6 +1,3 @@
-CCULife Wiki
-===
-
 * CCULife 架構
 * CCUData 架構
   * rxJava
